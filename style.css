@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  color: #222;
+}
+
+/* زر الوضع الليلي */
+.theme-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 30px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+/* هيدر */
+header {
+  background: linear-gradient(135deg, #0a3d62, #1e90ff);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* محتوى */
+main {
+  max-width: 900px;
+  margin: -40px auto 40px;
+  padding: 0 15px;
+}
+
+section {
+  background: white;
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* أزرار */
+.action-btn {
+  display: block;
+  margin: 15px auto;
+  background: linear-gradient(135deg, #0a3d62, #1e90ff);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* رسالة */
+.hidden {
+  display: none;
+}
+
+.show {
+  display: block;
+  opacity: 1;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+body.dark section {
+  background: #1e293b;
+}
+
+/* Scroll Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+body.dark .card {
+  background: #334155;
+}
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: #0a3d62;
+}
+
+.project-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.action-btn.secondary {
+  background: #e5e7eb;
+  color: #111;
+}
+.project-header {
+  background: linear-gradient(135deg, #0a3d62, #1e90ff);
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.project-section {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  }
